@@ -1,4 +1,4 @@
-# Project Launcher — zoxide + fzf powered project picker
+# Directory Launcher — zoxide + fzf powered directory picker
 # Keybind: Ctrl+P opens fuzzy directory picker with action selection
 # Also available as `pp` command
 #

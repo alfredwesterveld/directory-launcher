@@ -10,7 +10,7 @@ triggers:
   - delete action
 ---
 
-# Manage project-launcher actions
+# Manage directory-launcher actions
 
 When the user asks to add or remove an action from the launcher, update **both** files below to keep them in sync.
 

@@ -1,8 +1,8 @@
-# Project Launcher
+# Directory Launcher
 
-Fuzzy project picker for the terminal, powered by [zoxide](https://github.com/ajeetdsouza/zoxide) + [fzf](https://github.com/junegunn/fzf).
+Fuzzy directory picker for the terminal, powered by [zoxide](https://github.com/ajeetdsouza/zoxide) + [fzf](https://github.com/junegunn/fzf).
 
-Hit `Ctrl+P`, type a few characters to find your project, pick an action — done.
+Hit `Ctrl+P`, type a few characters to find your directory, pick an action — done.
 
 ## Install
 
@@ -16,8 +16,8 @@ chmod +x install.sh
 
 | Shortcut    | What it does                                               |
 |-------------|------------------------------------------------------------|
-| `Ctrl+P`    | Open fuzzy project picker → select action |
-| `pp`        | Same as Ctrl+P, typed as command                           |
+| `Ctrl+P`    | Open fuzzy directory picker → select action |
+| `pp`        | Same as Ctrl+P, typed as command                            |
 | `z <query>` | Jump to directory (zoxide auto-learned)                    |
 | `zi`        | Interactive directory picker (zoxide built-in)             |
 
@@ -25,14 +25,14 @@ Zoxide learns directories as you navigate — no manual config needed.
 
 ## Actions
 
-After picking a project, you choose an action:
+After picking a directory, you choose an action:
 
 | Action   | What it does                                      |
 |----------|---------------------------------------------------|
 | `cd`     | Navigate to the directory (default if you cancel) |
-| `claude` | Open [Claude Code](https://claude.ai/claude-code) in the project |
-| `code`   | Open [VS Code](https://code.visualstudio.com) in the project |
-| `zed`    | Open [Zed](https://zed.dev) in the project       |
+| `claude` | Open [Claude Code](https://claude.ai/claude-code) in the directory |
+| `code`   | Open [VS Code](https://code.visualstudio.com) in the directory |
+| `zed`    | Open [Zed](https://zed.dev) in the directory     |
 
 ## Requirements
 
