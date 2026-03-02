@@ -7,7 +7,7 @@ Hit `Ctrl+P`, type a few characters to find your directory, pick an action — d
 ## Install
 
 ```bash
-git clone <this-repo> && cd <this-repo>
+git clone https://github.com/alfredwesterveld/directory-launcher.git && cd directory-launcher
 chmod +x install.sh
 ./install.sh
 ```
