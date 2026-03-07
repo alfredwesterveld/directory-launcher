@@ -17,11 +17,7 @@ chmod +x install.sh
 | Shortcut    | What it does                                               |
 |-------------|------------------------------------------------------------|
 | `Ctrl+P`    | Open fuzzy directory picker, cd into selection              |
-| `pp`        | Same as Ctrl+P, typed as command                            |
-| `z <query>` | Jump to directory (zoxide auto-learned)                    |
-| `zi`        | Interactive directory picker (zoxide built-in)             |
-
-Zoxide learns directories as you navigate — no manual config needed.
+| `dp`        | Same as Ctrl+P, typed as command                            |
 
 ## Requirements
 

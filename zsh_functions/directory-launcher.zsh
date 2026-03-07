@@ -1,6 +1,6 @@
 # Directory Launcher — zoxide + fzf powered directory picker
 # Keybind: Ctrl+P opens fuzzy directory picker, cd's into selection
-# Also available as `pp` command
+# Also available as `dp` command
 #
 # Depends on: brew install fzf zoxide
 
@@ -18,7 +18,7 @@ function _directory_pick() {
 }
 
 # Standalone command
-function pp() { _directory_pick; }
+alias dp=_directory_pick
 
 # ZLE widget + keybind
 zle -N _directory_pick
