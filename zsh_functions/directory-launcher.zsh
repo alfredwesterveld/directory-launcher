@@ -4,7 +4,7 @@
 #
 # Depends on: brew install fzf zoxide
 
-function _project_pick() {
+function _directory_pick() {
   local dir
   dir=$(zoxide query -i) || { zle redisplay 2>/dev/null; return; }
   [[ -z "$dir" ]] && { zle redisplay 2>/dev/null; return; }
@@ -18,8 +18,8 @@ function _project_pick() {
 }
 
 # Standalone command
-function pp() { _project_pick; }
+function pp() { _directory_pick; }
 
 # ZLE widget + keybind
-zle -N _project_pick
-bindkey '^P' _project_pick
+zle -N _directory_pick
+bindkey '^P' _directory_pick
