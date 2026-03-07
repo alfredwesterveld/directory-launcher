@@ -1,5 +1,5 @@
 # Directory Launcher — zoxide + fzf powered directory picker
-# Keybind: Ctrl+P opens fuzzy directory picker with action selection
+# Keybind: Ctrl+P opens fuzzy directory picker, cd's into selection
 # Also available as `pp` command
 #
 # Depends on: brew install fzf zoxide
@@ -9,16 +9,7 @@ function _project_pick() {
   dir=$(zoxide query -i) || { zle redisplay 2>/dev/null; return; }
   [[ -z "$dir" ]] && { zle redisplay 2>/dev/null; return; }
 
-  local action
-  action=$(printf "cd\nclaude\ncode\nzed" | fzf --height=7 --reverse --border --prompt="Action > ") || action="cd"
-
   cd "$dir" || return
-
-  case "$action" in
-    claude) claude ;;
-    code)   code . ;;
-    zed)    zed . ;;
-  esac
 
   if [[ -n "$WIDGET" ]]; then
     zle reset-prompt
