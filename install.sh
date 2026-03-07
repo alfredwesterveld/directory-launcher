@@ -1,14 +1,15 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-echo "==> Installing dependencies..."
-brew install fzf zoxide
-
-echo "==> Cleaning up old project-launcher installation..."
-rm -f ~/.zsh_functions/project-launcher.zsh
-if [[ -f ~/.zshrc ]]; then
-  sed -i '' '/^# project-launcher$/,/^$/d' ~/.zshrc
-  echo "  Removed old project-launcher entries from ~/.zshrc"
+echo "==> Checking dependencies..."
+missing=()
+command -v fzf  &>/dev/null || missing+=(fzf)
+command -v zoxide &>/dev/null || missing+=(zoxide)
+if (( ${#missing[@]} )); then
+  echo "  Installing ${missing[*]}..."
+  brew install "${missing[@]}"
+else
+  echo "  fzf and zoxide already installed"
 fi
 
 echo "==> Linking zsh_functions..."
